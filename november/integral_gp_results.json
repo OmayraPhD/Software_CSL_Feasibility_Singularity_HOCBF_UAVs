@@ -1,0 +1,86 @@
+{
+  "protocol": "Offline integral-observation GP trained on the disturbed log; evaluated on separate nominal log (shared initial state retained).",
+  "windows": 37,
+  "window_length": 1.0,
+  "window_stride": 0.25,
+  "acquisition": "Y=Q*h-Lpsi*eta4_ref; no pointwise residual or perturbation used in the acquisition/fitting.",
+  "kernel": "Unit RBF length 4 with training-only standardization; mean/scale from acquired integral data; regularizer 1e-8.",
+  "sigma_h": 0.01,
+  "noise_model": "Independent Gaussian errors in squared-distance observations; exact remaining states/inputs. Full overlapping-window covariance Q Q^T is included.",
+  "evaluation": "2001 nominal-log states per edge. Analytic residual is used only for scoring.",
+  "metrics": [
+    {
+      "edge": [
+        1,
+        2
+      ],
+      "measurement": "clean",
+      "rmse": 17.132059668299203,
+      "max_ratio": 0.16683182038606165,
+      "coverage": 1.0,
+      "max_error": 80.58558931822768,
+      "mean_std": 56.514422475156096
+    },
+    {
+      "edge": [
+        1,
+        2
+      ],
+      "measurement": "noisy_h",
+      "rmse": 21.764717617193277,
+      "max_ratio": 0.27253126290443086,
+      "coverage": 1.0,
+      "max_error": 116.480319885791,
+      "mean_std": 62.49092678408787
+    },
+    {
+      "edge": [
+        1,
+        3
+      ],
+      "measurement": "clean",
+      "rmse": 106.85753763617114,
+      "max_ratio": 0.3824013720734206,
+      "coverage": 1.0,
+      "max_error": 228.7059318477973,
+      "mean_std": 140.8266466864028
+    },
+    {
+      "edge": [
+        1,
+        3
+      ],
+      "measurement": "noisy_h",
+      "rmse": 107.61100061228336,
+      "max_ratio": 0.3893710911433656,
+      "coverage": 1.0,
+      "max_error": 234.55128485531722,
+      "mean_std": 144.37441594604567
+    },
+    {
+      "edge": [
+        2,
+        3
+      ],
+      "measurement": "clean",
+      "rmse": 56.43795376180132,
+      "max_ratio": 0.39221679438615686,
+      "coverage": 1.0,
+      "max_error": 122.56347668443111,
+      "mean_std": 74.2230334441249
+    },
+    {
+      "edge": [
+        2,
+        3
+      ],
+      "measurement": "noisy_h",
+      "rmse": 60.48778696166889,
+      "max_ratio": 0.3643813539104829,
+      "coverage": 1.0,
+      "max_error": 115.01068350604152,
+      "mean_std": 76.36739278789702
+    }
+  ],
+  "limitations": "No new closed-loop run with these regressors, no uncertain-state-input test, no real sensor/motor validation, no uniform-domain confidence claim. Gaussian test noise is not the bounded-error RKHS hypothesis."
+}

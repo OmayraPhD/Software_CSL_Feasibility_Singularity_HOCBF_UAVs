@@ -1,0 +1,60 @@
+{
+  "protocol": "New zero-uncertainty two-agent stress test; original three-agent experiment unchanged.",
+  "outcomes": [
+    {
+      "dt": 0.001,
+      "stop": null,
+      "duration": 1.0,
+      "initial_HOCBF": [
+        0.3599999999999999,
+        1.919999999999999,
+        8.180039993459992,
+        11.944454252457547
+      ],
+      "initial_Gamma": -122.63927230613106,
+      "min_Gamma": -122.63927230613106,
+      "max_minimum_slack": 122.63927230613106,
+      "positive_slack_samples": 35,
+      "min_distance": 0.8623646518971994,
+      "min_relaxed_row_residual": 0.0,
+      "min_squared_distance_minus_predicted_bound": 0.13361402143214168,
+      "min_auxiliary_input_residual": 0.0,
+      "f_range": [
+        12.430039630428748,
+        13.051030142726182
+      ],
+      "max_abs_nu": 100.0,
+      "max_abs_tau": 0.1,
+      "max_per_agent_nu_step_change": 136.49017004165455,
+      "max_normalized_input_jump": 1.930262496035178
+    },
+    {
+      "dt": 0.0005,
+      "stop": null,
+      "duration": 1.0,
+      "initial_HOCBF": [
+        0.3599999999999999,
+        1.919999999999999,
+        8.180039993459992,
+        11.944454252457547
+      ],
+      "initial_Gamma": -122.63927230613106,
+      "min_Gamma": -122.63927230613106,
+      "max_minimum_slack": 122.63927230613106,
+      "positive_slack_samples": 69,
+      "min_distance": 0.8623311043026928,
+      "min_relaxed_row_residual": 0.0,
+      "min_squared_distance_minus_predicted_bound": 0.13355616203826554,
+      "min_auxiliary_input_residual": 0.0,
+      "f_range": [
+        12.43232561551293,
+        13.04890868246423
+      ],
+      "max_abs_nu": 100.0,
+      "max_abs_tau": 0.1,
+      "max_per_agent_nu_step_change": 70.0381858592661,
+      "max_normalized_input_jump": 0.9904895232618163
+    }
+  ],
+  "limitations": "Sampled integration only; does not certify the intersample inequality, recursive feasibility, or constant-rank hypotheses."
+}

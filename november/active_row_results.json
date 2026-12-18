@@ -1,0 +1,48 @@
+{
+  "normalization": "Collision rows normalized to unit norm; consolidated box representation -u<=-lb, u<=ub. Active if normalized residual <= tolerance.",
+  "results": [
+    {
+      "case": "zero_uncertainty",
+      "sample_count": 2001,
+      "thresholds": {
+        "1e-08": {
+          "max_active_rows": 3,
+          "rank_deficient_samples": 0,
+          "min_positive_singular_value": 0.6906059546310159
+        },
+        "1e-06": {
+          "max_active_rows": 3,
+          "rank_deficient_samples": 0,
+          "min_positive_singular_value": 0.6906059546310159
+        },
+        "0.0001": {
+          "max_active_rows": 3,
+          "rank_deficient_samples": 0,
+          "min_positive_singular_value": 0.6906059546310159
+        }
+      }
+    },
+    {
+      "case": "GP_disturbed",
+      "sample_count": 2001,
+      "thresholds": {
+        "1e-08": {
+          "max_active_rows": 3,
+          "rank_deficient_samples": 0,
+          "min_positive_singular_value": 0.6673356681365203
+        },
+        "1e-06": {
+          "max_active_rows": 3,
+          "rank_deficient_samples": 0,
+          "min_positive_singular_value": 0.6673356681365203
+        },
+        "0.0001": {
+          "max_active_rows": 3,
+          "rank_deficient_samples": 0,
+          "min_positive_singular_value": 0.6673356681365203
+        }
+      }
+    }
+  ],
+  "limitations": "Floating-point diagnostic on recorded, inexact QP solutions. Not an exact active-set identification or verification on a neighbourhood or between samples."
+}

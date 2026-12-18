@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software or these numerical data, please cite this GitHub software release and the associated IEEE Control Systems Letters article. Python source code is MIT-licensed; numerical data and other original research materials are CC BY 4.0; see LICENSE.md."
+title: "Feasibility and Singularity in High-Order Safety-Critical Control for Quadrotor UAVs"
+type: software
+authors:
+  - family-names: "Yago Nieto"
+    given-names: "Omayra"
+    affiliation: "Universidad Politécnica de Madrid, Spain"
+    orcid: "https://orcid.org/0009-0008-9783-922X"
+  - family-names: "Colombo"
+    given-names: "Leonardo J."
+    affiliation: "Centre for Automation and Robotics (CSIC-UPM), Spain"
+    orcid: "https://orcid.org/0000-0001-6493-6113"
+version: "1.0.1"
+repository-code: "https://github.com/OmayraPhD/Software_CSL_Feasibility_Singularity_HOCBF_UAVs"
+url: "https://github.com/OmayraPhD/Software_CSL_Feasibility_Singularity_HOCBF_UAVs/releases/tag/v1.0.1"
+license: MIT
+keywords:
+  - "high-order control barrier functions"
+  - "quadrotor UAVs"
+  - "safety-critical control"
+  - "aggregate feasibility"
+  - "Gaussian processes"
+  - "multi-agent systems"
+  - "collision avoidance"
+  - "computational reproducibility"

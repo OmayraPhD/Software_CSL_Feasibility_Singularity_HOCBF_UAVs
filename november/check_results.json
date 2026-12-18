@@ -1,0 +1,34 @@
+{
+  "note": "Noiseless trajectory-label acquisition check only; no integral-observation GP fitted.",
+  "reproduced": {
+    "min_distance": 0.8951255254851658,
+    "max_gp_ratio": 0.335460685287964,
+    "min_margin": 5528.581971995121
+  },
+  "integral_checks": [
+    {
+      "window_seconds": 0.5,
+      "n_windows": 20,
+      "max_abs_error": 7.357521951689705e-06,
+      "rms_error": 1.6527136684218098e-06,
+      "truth_rms": 228.07238065120123,
+      "normalized_rms": 7.24644371099612e-09
+    },
+    {
+      "window_seconds": 1.0,
+      "n_windows": 10,
+      "max_abs_error": 7.5704582656044295e-06,
+      "rms_error": 1.7179960415929295e-06,
+      "truth_rms": 216.6177918218553,
+      "normalized_rms": 7.931001544904471e-09
+    },
+    {
+      "window_seconds": 2.0,
+      "n_windows": 5,
+      "max_abs_error": 2.02697837892174e-06,
+      "rms_error": 8.411464378838424e-07,
+      "truth_rms": 220.43671350286996,
+      "normalized_rms": 3.815818266011715e-09
+    }
+  ]
+}

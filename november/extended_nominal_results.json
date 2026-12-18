@@ -1,0 +1,5 @@
+{
+  "protocol": "Matched extended-input nominal controller with auxiliary thrust/actuator constraints only; no collision inequalities. Same 3-UAV initial state, references and settings as original fourth-order trial.",
+  "min_distance": 0.3001020009885557,
+  "dt": 0.005
+}

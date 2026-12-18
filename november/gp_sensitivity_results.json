@@ -1,0 +1,109 @@
+{
+  "protocol": "Fixed disturbed evaluation trajectory from original RBF(length=4), beta=16 controller; 2001 state evaluations per edge. Fitting uses the separate nominal trajectory plus state perturbations. The shared initial state is retained. Original seed 19, nested training sizes, additional seeds 7 and 31. Preprocessing fitted on each training set. Pointwise analytic labels and original predictive standard deviations. This is not statistical independence, a new closed-loop comparison, or uniform domain certification.",
+  "test_samples_per_edge": 2001,
+  "model_comparison": [
+    {
+      "kernel": "RBF",
+      "length": 4.0,
+      "n_per_edge": 202,
+      "rmse": 12.130545799381814,
+      "max_ratio": 0.3354606852880173,
+      "coverage": 1.0,
+      "worst_error": 100.72878845086703,
+      "mean_std": 29.47845124181226,
+      "latent_std_max_ratio": 0.3371663838277423
+    },
+    {
+      "kernel": "RBF",
+      "length": 2.0,
+      "n_per_edge": 202,
+      "rmse": 35.29583882450419,
+      "max_ratio": 0.4209950857954655,
+      "coverage": 1.0,
+      "worst_error": 255.41571978894757,
+      "mean_std": 62.23969365945201
+    },
+    {
+      "kernel": "RBF",
+      "length": 8.0,
+      "n_per_edge": 202,
+      "rmse": 10.699054326431023,
+      "max_ratio": 0.7754923119150057,
+      "coverage": 1.0,
+      "worst_error": 53.609847178106264,
+      "mean_std": 10.992930373907331
+    },
+    {
+      "kernel": "Matern52",
+      "length": 4.0,
+      "n_per_edge": 202,
+      "rmse": 12.841580542161983,
+      "max_ratio": 0.20578383476035442,
+      "coverage": 1.0,
+      "worst_error": 114.95259859889262,
+      "mean_std": 40.370587887836855
+    },
+    {
+      "kernel": "RBF",
+      "length": 4.0,
+      "n_per_edge": 102,
+      "rmse": 18.188179696505028,
+      "max_ratio": 0.29041886459207306,
+      "coverage": 1.0,
+      "worst_error": 167.62763098865761,
+      "mean_std": 35.93080110442966
+    },
+    {
+      "kernel": "RBF",
+      "length": 4.0,
+      "n_per_edge": 402,
+      "rmse": 9.040417798608447,
+      "max_ratio": 0.2913200069793779,
+      "coverage": 1.0,
+      "worst_error": 79.24998763117185,
+      "mean_std": 25.515026726202795
+    },
+    {
+      "kernel": "RBF_seed7",
+      "length": 4.0,
+      "n_per_edge": 202,
+      "rmse": 11.147337867702301,
+      "max_ratio": 0.2275337257106863,
+      "coverage": 1.0,
+      "worst_error": 89.90261640286914,
+      "mean_std": 29.819116260304604
+    },
+    {
+      "kernel": "RBF_seed31",
+      "length": 4.0,
+      "n_per_edge": 202,
+      "rmse": 14.560087377860928,
+      "max_ratio": 0.24326502467196717,
+      "coverage": 1.0,
+      "worst_error": 97.20463356099191,
+      "mean_std": 29.953719606217533
+    }
+  ],
+  "beta_comparison": [
+    {
+      "beta": 1.0,
+      "max_ratio": 1.3418427411519507,
+      "coverage": 0.978344161252707
+    },
+    {
+      "beta": 4.0,
+      "max_ratio": 0.670921370576015,
+      "coverage": 1.0
+    },
+    {
+      "beta": 16.0,
+      "max_ratio": 0.3354606852880173,
+      "coverage": 1.0
+    },
+    {
+      "beta": 64.0,
+      "max_ratio": 0.16773034264401113,
+      "coverage": 1.0
+    }
+  ]
+}
