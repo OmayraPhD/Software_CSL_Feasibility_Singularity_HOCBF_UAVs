@@ -1,0 +1,11 @@
+{
+  "calibration_states": 3000,
+  "test_states": 3000,
+  "multiplier": 6.260559096590388,
+  "test_4sigma_violations": 26,
+  "test_calibrated_envelope_violations": 0,
+  "test_calibrated_residual_bound_violations": 0,
+  "mean_calibrated_half_width": 3527.1812036081415,
+  "mean_4sigma": 2253.5886327015796,
+  "test_rmse": 577.3447602437914
+}
